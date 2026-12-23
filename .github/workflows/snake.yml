@@ -28,11 +28,11 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # color_dots goes empty -> lightest -> darkest fill.
-          # Empty squares are a visible grey so the grid reads on dark bg.
+          # Every color needs its leading "#"; without it the snake renders black.
+          # color_dots order: empty, then lightest to busiest day.
           outputs: |
-            dist/github-snake.svg?color_snake=509353&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
-            dist/github-snake-dark.svg?color_snake=39d353&color_dots=#484f58,#0e4429,#006d32,#26a641,#39d353
+            dist/github-snake.svg?color_snake=#ff6f59&color_dots=#e3ebe9,#a8ead9,#2fd6b5,#ffbe4d,#f08a3c
+            dist/github-snake-dark.svg?color_snake=#ff6f59&color_dots=#1d3038,#17695f,#2fd6b5,#ffbe4d,#fff0bd
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4.0.0
