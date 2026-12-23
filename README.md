@@ -35,7 +35,7 @@ I work where city planning and code meet. I turn geographic data into maps, mode
       <h3>The developer</h3>
       <ul>
         <li>Freelance GIS analyst since 2023, working with clients worldwide</li>
-        <li>Urban growth models in Python: machine learning, cellular automata and agents</li>
+        <li>Urban growth models in Python: percolation, machine learning, cellular automata and agents</li>
         <li>Interactive web maps with React, Leaflet and Flask</li>
       </ul>
     </td>
@@ -47,6 +47,13 @@ I work where city planning and code meet. I turn geographic data into maps, mode
 <h2 align="center">Featured projects</h2>
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/thulnithsathviru/urban-percolation-sri-lanka"><img src="assets/urban-percolation.svg" width="100%" alt="Why Cities Connect When They Do: buildings link into clusters until one critical distance joins them" /></a>
+      <p>My final-year research. It finds the distance at which Sri Lanka's scattered buildings join into connected settlements, both in a straight line and along roads. Nationally that is 151 m in a straight line and 255 m along roads.</p>
+      <p><a href="https://github.com/thulnithsathviru/urban-percolation-sri-lanka"><strong>View the code and method</strong></a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/thulnithsathviru/Elephant-Guard"><img src="assets/elephant-guard.svg" width="100%" alt="Elephant Guard, a human-elephant conflict web map for Sri Lanka" /></a>
@@ -65,6 +72,7 @@ I work where city planning and code meet. I turn geographic data into maps, mode
 
 <h2 align="center">Research</h2>
 
+- **Why Cities Connect When They Do.** Final-year research project, University of Moratuwa, 2026.
 - **Housing Typology, Housing Quality and Residential Land Suitability in an Estate Settlement: High Forest Division No. 2, Sri Lanka.** Co-author, paper presented at FARU 2026, University of Moratuwa.
 - **A transitioning population and slow-moving institutions: Livelihood diversification, changing aspirations and housing inadequacy among Malaiyaha plantation communities in Sri Lanka.** Co-author, oral presentation at DemARS 2026, University of Colombo.
 
