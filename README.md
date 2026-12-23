@@ -1,7 +1,7 @@
 <h1 align="center">Thulnith Sathviru</h1>
 
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Thulnith Sathviru: urban planner who codes. An isometric city builds itself beside the name." />
+  <img src="assets/header.svg" width="100%" alt="Thulnith Sathviru: urban planner and GIS analyst. An isometric city builds itself beside the name." />
 </p>
 
 <p align="center">
@@ -12,14 +12,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/thulnithsathviru">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0008-9765-3142">ORCID</a> &nbsp;·&nbsp;
-  <a href="mailto:thulnithsathviru02@gmail.com">thulnithsathviru02@gmail.com</a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thulnithsathviru02@gmail.com">Email</a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <h2 align="center">About me</h2>
 
-I work where city planning and code meet. I turn geographic data into maps, models and web tools that help people decide how a place should grow.
+I am an urban planner working across land use, housing, transport, environment and urban design. I use spatial data, maps and digital tools to understand places and plan them better.
 
 <table>
   <tr>
