@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/thulnithsathviru">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0008-9765-3142">ORCID</a> &nbsp;·&nbsp;
-  <a href="mailto:thulnithsathviruofficial@gmail.com">Email</a>
+  <a href="mailto:thulnithsathviru02@gmail.com">thulnithsathviru02@gmail.com</a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
